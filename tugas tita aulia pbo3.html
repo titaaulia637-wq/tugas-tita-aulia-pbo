@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulir Pendaftaran Pasien</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #e0f7fa, #e1bee7);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+    }
+    .form-container {
+      background: #fff;
+      padding: 25px 30px;
+      margin: 40px 0;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+      width: 100%;
+      max-width: 700px;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+    label {
+      font-weight: bold;
+      margin-bottom: 6px;
+      display: block;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: #7b1fa2;
+      box-shadow: 0 0 5px rgba(123,31,162,0.3);
+    }
+    button {
+      width: 48%;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .btn-submit {
+      background-color: #7b1fa2;
+      color: white;
+      transition: background 0.3s;
+    }
+    .btn-submit:hover {
+      background-color: #5e1480;
+    }
+    .btn-reset {
+      background-color: #e0e0e0;
+      color: #333;
+    }
+    .btn-reset:hover {
+      background-color: #c2c2c2;
+    }
+    .form-actions {
+      display: flex;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Formulir Pendaftaran Pasien</h2>
+    <form>
+      <label for="nama">Nama Lengkap</label>
+      <input type="text" id="nama" name="nama" value="Tita Aulia" required>
+
+      <label for="tgl">Tanggal Lahir</label>
+      <input type="date" id="tgl" name="tgl" required>
+
+      <label for="usia">Usia</label>
+      <input type="text" id="usia" name="usia" value="18 tahun" readonly>
+
+      <label for="alamat">Alamat Lengkap</label>
+      <textarea id="alamat" name="alamat" rows="3" required>Jl. Marunda Kongsi RT 004/007</textarea>
+
+      <label for="telepon">Nomor Telepon Pasien</label>
+      <input type="tel" id="telepon" name="telepon" placeholder="08xxxxxxxxxx" required>
+
+      <label for="bpjs">Nomor BPJS / Asuransi</label>
+      <input type="text" id="bpjs" name="bpjs" placeholder="Masukkan nomor BPJS/Asuransi">
+
+      <label for="hubungan">Hubungan dengan Pasien</label>
+      <select id="hubungan" name="hubungan">
+        <option value="">-- Pilih Hubungan --</option>
+        <option value="orangtua">Orang Tua</option>
+        <option value="anak">Anak</option>
+        <option value="suami">Suami</option>
+        <option value="istri">Istri</option>
+        <option value="lainnya">Lainnya</option>
+      </select>
+
+      <label for="riwayat">Riwayat Penyakit / Alergi</label>
+      <textarea id="riwayat" name="riwayat" rows="3" placeholder="Tulis riwayat penyakit jika ada"></textarea>
+
+      <div class="form-actions">
+        <button type="reset" class="btn-reset">Reset</button>
+        <button type="submit" class="btn-submit">Daftar</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
